@@ -1,0 +1,15 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "antarchy"
+		}
+	],
+	"entity": "antarchy:butterfly",
+	"render_scale": 0.4,
+	"saved_tags": [
+		"TextureVariant",
+		"StageTicks",
+		"ActivityState"
+	]
+}

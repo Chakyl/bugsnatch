@@ -1,0 +1,12 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "alexsmobs"
+		}
+	],
+	"entity": "alexsmobs:tarantula_hawk",
+	"render_scale": 0.4,
+	"bites": true,
+	"bite_damage": 2
+}

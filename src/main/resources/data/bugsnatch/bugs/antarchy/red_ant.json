@@ -1,0 +1,11 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "antarchy"
+		}
+	],
+	"entity": "antarchy:red_ant",
+	"bites": true,
+	"bite_damage": 1
+}

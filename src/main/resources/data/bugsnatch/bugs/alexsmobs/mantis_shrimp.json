@@ -1,0 +1,11 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "alexsmobs"
+		}
+	],
+	"entity": "alexsmobs:mantis_shrimp",
+	"render_scale": 0.4,
+    "saved_tags": ["Variant"]
+}

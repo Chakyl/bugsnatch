@@ -1,0 +1,19 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "antarchy"
+		}
+	],
+	"entity": "antarchy:scorpion",
+	"render_scale": 0.5,
+	"bites": true,
+	"bite_damage": 3,
+	"bite_effects": [
+		{
+			"id": "minecraft:poison",
+			"duration": 120,
+			"amplifier": 0
+		}
+	]
+}

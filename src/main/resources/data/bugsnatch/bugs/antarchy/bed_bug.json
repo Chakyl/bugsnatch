@@ -1,0 +1,12 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "antarchy"
+		}
+	],
+	"entity": "antarchy:bed_bug",
+	"render_scale": 0.4,
+	"bites": true,
+	"bite_damage": 2
+}

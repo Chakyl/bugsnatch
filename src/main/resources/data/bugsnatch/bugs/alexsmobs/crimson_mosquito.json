@@ -1,0 +1,12 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "alexsmobs"
+		}
+	],
+	"entity": "alexsmobs:crimson_mosquito",
+	"render_scale": 0.8,
+	"bites": true,
+	"bite_damage": 4
+}

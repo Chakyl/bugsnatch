@@ -1,0 +1,13 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "antarchy"
+		}
+	],
+	"entity": "antarchy:rolly_polly",
+	"render_scale": 0.5,
+	"saved_tags": [
+		"Rolled"
+	]
+}

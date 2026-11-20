@@ -1,0 +1,19 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "alexsmobs"
+		}
+	],
+	"entity": "alexsmobs:enderiophage",
+	"render_scale": 0.4,
+	"bites": true,
+	"bite_damage": 2,
+	"bite_effects": [
+		{
+			"id": "alexsmobs:ender_flu",
+			"duration": 2400,
+			"amplifier": 0
+		}
+	]
+}
